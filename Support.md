@@ -1,6 +1,6 @@
 # Support — Sprint Canvas: Capacity for Jira
 
-upport contact: claritylabsapps@gmail.com 
+Support contact: claritylabsapps@gmail.com  
 Support hours: Mon–Fri, 10:00–18:00 CET (best effort)  
 Target response time: within 2 business days (best effort)
 
@@ -49,7 +49,7 @@ If app scopes changed, Jira may require a re-consent / upgrade cycle.
 
 What to do:
 - `forge deploy -e production`
-- `forge install --upgrade -e production -p Jira -s <<SITE>>`
+- 'forge install --upgrade -e production -p Jira -s <your-site>.atlassian.net'
 
 ## Data & privacy
 
