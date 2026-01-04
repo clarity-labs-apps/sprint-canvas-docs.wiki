@@ -6,7 +6,7 @@ Target response time: within 2 business days (best effort)
 
 ## What the app does
 
-Sprint Canvas adds a **Capacity** tab to Jira Scrum boards and shows:
+Sprint Canvas adds a **Capacity page to Jira projects** (Project page module). It uses a selected Scrum board to compute demand vs capacity for the next 3 sprints and shows:
 
 - demand vs capacity (in Story Points or Hours/Days, depending on board estimation)
 - utilization %
