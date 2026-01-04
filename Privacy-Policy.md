@@ -66,4 +66,4 @@ We may update this Privacy Policy from time to time. We will update the effectiv
 
 ## Contact
 
-For privacy questions, contact: **<<SUPPORT_EMAIL>>**
+For privacy questions, contact: [claritylabsapps@gmail.com](mailto:claritylabsapps@gmail.com)
