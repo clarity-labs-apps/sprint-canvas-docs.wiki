@@ -4,11 +4,11 @@ Official documentation for **Sprint Canvas** (Jira Cloud) — an Atlassian Forge
 
 | Start here |
 |---|
-| **Support**: contact, bug reports, feature requests → [Support](Support) |
-| **Privacy Policy**: data handling and permissions → [Privacy-Policy](Privacy-Policy) |
+| **Support** - contact, bug reports, feature requests → [Support](Support) |
+| **Privacy Policy** - data handling and permissions → [Privacy-Policy](Privacy-Policy) |
 
 ## What is this wiki?
-This wiki contains the Public docs for users and Marketplace review:
+This wiki contains the public docs for users and Marketplace review:
 - Support instructions
 - Privacy policy
 
