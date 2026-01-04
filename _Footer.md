@@ -1,4 +1,2 @@
-### Sprint Canvas Docs
-- [Home](Home)
-- [Privacy Policy](Privacy-Policy)
-- [Support](Support)
+## Marketplace
+If you arrived here from Atlassian Marketplace, use **Support** and **Privacy Policy** above.
