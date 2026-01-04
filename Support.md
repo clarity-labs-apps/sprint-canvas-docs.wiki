@@ -1,8 +1,8 @@
 # Support — Sprint Canvas: Capacity for Jira
 
-**Support contact:** max.arden.20@gmail.com  
-**Support hours:** Mon–Fri, 10:00–18:00 CET (best effort)  
-**Target response time:** within 2 business days (best effort)
+upport contact: claritylabsapps@gmail.com 
+Support hours: Mon–Fri, 10:00–18:00 CET (best effort)  
+Target response time: within 2 business days (best effort)
 
 ## What the app does
 
