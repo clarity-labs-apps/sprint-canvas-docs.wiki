@@ -13,6 +13,6 @@ This wiki contains the minimum set of public pages required for users and Market
 - Privacy policy
 
 ## Quick navigation
-- [Support](Support)
+- [Support](https://github.com/clarity-labs-apps/sprint-canvas-docs/wiki/Support)
 - [Privacy Policy](Privacy-Policy)
 - [Home](Home)
