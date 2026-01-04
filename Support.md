@@ -8,7 +8,7 @@
 
 Sprint Canvas adds a **Capacity** tab to Jira Scrum boards and shows:
 
-- demand vs capacity (in Story Points or time, depending on board estimation)
+- demand vs capacity (in Story Points or Hours/Days, depending on board estimation)
 - utilization %
 - health for the next 3 sprints (OK / Overbooked / No signal)
 - data quality signals (unestimated / unassigned)
