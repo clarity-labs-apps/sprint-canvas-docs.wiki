@@ -1,8 +1,8 @@
 # Support — Sprint Canvas: Capacity for Jira
 
-**Support contact:** <<SUPPORT_EMAIL>>  
-**Support hours:** <<SUPPORT_HOURS>>  
-**Target response time:** <<SLA_RESPONSE_TIME>> (e.g., 2 business days)
+**Support contact:** max.arden.20@gmail.com  
+**Support hours:** Mon–Fri, 10:00–18:00 CET (best effort)  
+**Target response time:** within 2 business days (best effort)
 
 ## What the app does
 
