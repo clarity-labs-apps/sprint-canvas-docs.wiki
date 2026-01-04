@@ -4,7 +4,7 @@ Effective date: 2026-01-04
 Partner / Vendor: Clarity Labs  
 Support contact: claritylabsapps@gmail.com
 
-This Privacy Policy describes how <<PARTNER_NAME>> (“we”, “us”) collects, uses, stores, and shares information when you use **Sprint Canvas: Capacity for Jira** (the “App”).
+This Privacy Policy describes how Clarity Labs (“we”, “us”) collects, uses, stores, and shares information when you use **Sprint Canvas: Capacity for Jira** (the “App”).
 
 ## Scope
 
@@ -53,7 +53,7 @@ The App is built on Atlassian Forge. Data transmission occurs over Atlassian inf
 ## Data retention
 
 Configuration is retained while the App remains installed, unless removed or overwritten by users.  
-To request deletion of stored configuration, contact us at **<<SUPPORT_EMAIL>>**.
+To request deletion of stored configuration, contact us at **claritylabsapps@gmail.com>**.
 
 ## Your choices
 
