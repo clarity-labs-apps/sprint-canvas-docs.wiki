@@ -1,8 +1,8 @@
 # Privacy Policy — Sprint Canvas: Capacity for Jira
 
-**Effective date:** 2026-01-02  
-**Partner / Vendor:** <<PARTNER_NAME>>  
-**Support contact:** <<SUPPORT_EMAIL>>  
+Effective date: 2026-01-04  
+Partner / Vendor: Clarity Labs  
+Support contact: claritylabsapps@gmail.com
 
 This Privacy Policy describes how <<PARTNER_NAME>> (“we”, “us”) collects, uses, stores, and shares information when you use **Sprint Canvas: Capacity for Jira** (the “App”).
 
